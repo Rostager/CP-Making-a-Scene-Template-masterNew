@@ -9,11 +9,17 @@ class Play extends Phaser.Scene {
         this.HP = stats.HP
         this.EXP = stats.EXP
     } 
+
     create() {
         console.log('Play: create');
         console.log(`HP: ${this.HP} EXP: ${this.EXP}`) // Returns undefined for each 
 
         this.scene.add('statsoverlayScene', StatsOverlay, false)
+        this.scene.launch('statsoverlayScene')
+    }
+
+    update() {
+        //console.log('Play: update')
     }
 
 }

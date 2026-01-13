@@ -9,6 +9,6 @@ class StatsOverlay extends Phaser.Scene {
     }
 
     update(){
-        console.log('StatsOverlay: update')
+        //console.log('StatsOverlay: update')
     }
 }
